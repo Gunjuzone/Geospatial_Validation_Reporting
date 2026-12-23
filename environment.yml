@@ -1,0 +1,13 @@
+name: geoval
+channels: [conda-forge]
+dependencies:
+  - earthengine-api=1.7.57
+  - matplotlib=3.11.2
+  - numpy=2.4.6
+  - pandas=3.1.2
+  - pyproj=3.7.2
+  - pytest=9.2.0
+  - python=3.11.18
+  - rasterio=1.4.4
+  - salib=1.6.0
+  - scipy=1.17.1
